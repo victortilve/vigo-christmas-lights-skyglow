@@ -352,6 +352,6 @@ Not applicable.
 
 # Data availability
 
-The sky brightness and weather data are public and can be obtained from MeteoGalicia (https://www.meteogalicia.gal) for the stations and periods listed in Table 1. The code, the SPARQL queries, the knowledge graph without the raw observations and the results are available at https://github.com/victortilve/vigo-christmas-lights-skyglow [to be archived on Zenodo with a DOI before submission]. Map geometries: IGN/CNIG municipal boundaries (CC BY 4.0) and © OpenStreetMap contributors (ODbL).
+The sky brightness and weather data are public and can be obtained from MeteoGalicia (https://www.meteogalicia.gal) for the stations and periods listed in Table 1. The code, the SPARQL queries, the knowledge graph without the raw observations and the results are available at https://github.com/victortilve/vigo-christmas-lights-skyglow and archived on Zenodo (version 1.0.0, https://doi.org/10.5281/zenodo.25291633). Map geometries: IGN/CNIG municipal boundaries (CC BY 4.0) and © OpenStreetMap contributors (ODbL).
 
 # References

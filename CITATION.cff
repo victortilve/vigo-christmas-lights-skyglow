@@ -7,6 +7,8 @@ authors:
     given-names: Víctor
     orcid: "https://orcid.org/0000-0002-9904-7735"
     affiliation: "Calidade do Ceo Nocturno; Centro Asociado UNED-Pontevedra; Red Española de Estudios sobre la Contaminación Lumínica (REECL)"
+doi: "10.5281/zenodo.25291633"
+version: "1.0.0"
 repository-code: "https://github.com/victortilve/vigo-christmas-lights-skyglow"
 license: MIT
 keywords:
