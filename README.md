@@ -1,6 +1,6 @@
 # Do Vigo's Christmas lights brighten the night sky?
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25291633.svg)](https://doi.org/10.5281/zenodo.25291633)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25291632.svg)](https://doi.org/10.5281/zenodo.25291632)
 
 A knowledge-graph-driven analysis of MeteoGalicia Sky Quality Meter (SQM)
 data around the switch-off of Vigo's Christmas lighting (seasons 2023–24,
@@ -95,7 +95,8 @@ Map geometries (stored in `kg/places/`, read from the graph):
 
 ## How to cite and licences
 
-Cite this repository with the metadata in [`CITATION.cff`](CITATION.cff) (Zenodo, version 1.0.0:
+Cite this repository with the metadata in [`CITATION.cff`](CITATION.cff) (Zenodo, all versions:
+[10.5281/zenodo.25291632](https://doi.org/10.5281/zenodo.25291632); version 1.0.0, cited in the article:
 [10.5281/zenodo.25291633](https://doi.org/10.5281/zenodo.25291633)). Code: MIT ([`LICENSE`](LICENSE)). Text, figures and the RDF graph:
 CC BY 4.0. Raw sky-brightness and weather data: MeteoGalicia (not redistributed here).
 Map geometries: IGN/CNIG (CC BY 4.0) and © OpenStreetMap contributors (ODbL).
