@@ -1,5 +1,5 @@
 ---
-title: "Christmas lighting and night-sky brightness in Vigo (Spain): an event study of the nightly switch-off with a knowledge graph"
+title: "Christmas lighting and night-sky brightness in Vigo (Spain): an event study with a knowledge graph"
 bibliography: ../references.bib
 csl: ../sage-vancouver-lrt.csl
 link-citations: false
