@@ -1,0 +1,50 @@
+# Stations used in the study. `files` are glob patterns relative to the repo
+# root; every matching MeteoGalicia CSV (columns: Fecha, Variable, Valor,
+# Código validación, Unidad; timestamps in UTC) is serialised into the graph.
+# `sensor_iri` must match kg/schema/sensors.ttl.
+
+stations:
+  porto_vigo:
+    sensor_iri: http://example.org#SQM_PortoVigo_VIG_42.241670_-8.727587
+    lat: 42.241670
+    lon: -8.727587
+    alt_m: 7
+    role: target
+    files:
+      - data/raw/meteogalicia/meteogalicia_porto_vigo_*.csv.gz
+
+  illas_cies:
+    sensor_iri: http://example.org#SQM_IllasCies_CIE_42.213900_-8.906000
+    lat: 42.213900
+    lon: -8.906000
+    alt_m: 25
+    role: secondary
+    files:
+      - data/raw/meteogalicia/meteogalicia_illas_cies_*.csv.gz
+
+  forcarei:
+    sensor_iri: http://example.org#SQM_Forcarei_FOR_42.610943_-8.370965
+    lat: 42.610943
+    lon: -8.370965
+    alt_m: 674
+    role: control
+    files:
+      - data/raw/meteogalicia/meteogalicia_forcarei_*.csv.gz
+
+  illa_ons:
+    sensor_iri: http://example.org#SQM_IllaOns_ONS_42.382084_-8.936188
+    lat: 42.382084   # MeteoGalicia station 10126 (Bueu)
+    lon: -8.936188
+    alt_m: 121
+    role: control
+    files:
+      - data/raw/meteogalicia/meteogalicia_illa_ons_*.csv.gz
+
+  campolongo:
+    sensor_iri: http://example.org#SQM_Campolongo_PON_42.425896_-8.643984
+    lat: 42.425896
+    lon: -8.643984
+    alt_m: 20
+    role: sensitivity   # Pontevedra has its own Christmas lights
+    files:
+      - data/raw/meteogalicia/meteogalicia_campolongo_*.csv.gz

@@ -1,0 +1,21 @@
+# Night-sky-brightness readings usable for the study:
+#   * astronomical night (Sun <= -18 deg)          -> vcl:isAstronomicalNight true
+#   * Moon below the horizon (no moonlight at all) -> vcl:isMoonAboveHorizon false
+# Moonlit readings are excluded, not modelled.
+PREFIX vcl:  <http://example.org/vcl#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?sensor ?label ?role ?time ?mag ?sunAlt ?moonAlt
+WHERE {
+  ?obs sosa:observedProperty vcl:NightSkyBrightness ;
+       sosa:madeBySensor ?sensor ;
+       sosa:resultTime ?time ;
+       sosa:hasSimpleResult ?mag ;
+       vcl:sunAltitude ?sunAlt ;
+       vcl:moonAltitude ?moonAlt ;
+       vcl:isAstronomicalNight true ;
+       vcl:isMoonAboveHorizon false .
+  OPTIONAL { ?sensor rdfs:label ?label }
+  OPTIONAL { ?sensor vcl:studyRole ?role }
+}

@@ -1,0 +1,559 @@
+% =============================================================================
+% Bibliography - Vigo Christmas lights and night-sky brightness
+% Import into Zotero: File > Import... > references.bib (or keep in sync with
+% the Better BibTeX plug-in). Keys follow AuthorYearKeyword.
+% "verified" in the note field = metadata checked against Crossref / publisher
+% page on 2026-12-15. Entries without it must be checked before submission.
+% Groups (keywords): skyglow-physics, measurement, interventions, festive-lighting,
+%   clouds-atmosphere, galicia, knowledge-graphs, statistics
+% =============================================================================
+
+% ---------------------------------------------------------------- festive lighting
+
+@mastersthesis{Tilve2025TFM,
+  author      = {Tilve, V{\'i}ctor},
+  title       = {Contribuci{\'o}n a la representaci{\'o}n del conocimiento y la explotaci{\'o}n de datos sobre contaminaci{\'o}n lum{\'i}nica},
+  school      = {Universidad Nacional de Educaci{\'o}n a Distancia (UNED)},
+  type        = {Master's thesis (TFM)},
+  year        = {2025},
+  publisher   = {Zenodo},
+  url         = {https://doi.org/10.5281/zenodo.18679318},
+  language    = {spanish},
+  note        = {CC BY 4.0. Code: https://github.com/victortilve/TFM-IA. verified (Zenodo record 18679318)}
+}
+
+@article{Czaplicka2026Funchal,
+  author   = {Czaplicka, Zofia and Krzemie{\'n}, Aleksandra and Czaplicka, Anna and Jagie{\l}{\l}o-Kowalczyk, Magdalena},
+  title    = {Christmas Lighting and Its Impact on the Brightness of the Night Sky: A Case Study of {Funchal}},
+  journal  = {Urban Science},
+  year     = {2026},
+  volume   = {10},
+  number   = {8},
+  pages    = {480},
+  doi      = {10.3390/urbansci10080480},
+  keywords = {festive-lighting, interventions, measurement},
+  note     = {verified. Closest precedent: hand-held SQM-L, 4 nights (2 on / 2 off) plus VIIRS Black Marble; ~36 \% brighter clear sky with lights on. Our design (continuous network, 3 seasons, controls) addresses its stated limitations.}
+}
+
+@article{Roman2015Holidays,
+  author   = {Rom{\'a}n, Miguel O. and Stokes, Eleanor C.},
+  title    = {Holidays in lights: Tracking cultural patterns in demand for energy services},
+  journal  = {Earth's Future},
+  year     = {2015},
+  volume   = {3},
+  number   = {6},
+  pages    = {182--205},
+  doi      = {10.1002/2014EF000285},
+  keywords = {festive-lighting},
+  note     = {verified. VIIRS DNB: Christmas/New Year lighting raises night-time radiance 20-50 \% in US suburbs.}
+}
+
+% ---------------------------------------------------------------- switch-off / intervention studies
+@article{Bara2019Streetlights,
+  author   = {Bar{\'a}, Salvador and Rodr{\'i}guez-Ar{\'o}s, {\'A}lvaro and P{\'e}rez, Marcos and Tosar, Borja and Lima, Raul C. and S{\'a}nchez de Miguel, Alejandro and Zamorano, Jaime},
+  title    = {Estimating the relative contribution of streetlights, vehicles, and residential lighting to the urban night sky brightness},
+  journal  = {Lighting Research \& Technology},
+  year     = {2019},
+  volume   = {51},
+  number   = {7},
+  pages    = {1092--1107},
+  doi      = {10.1177/1477153518808337},
+  keywords = {interventions, galicia, measurement},
+  note     = {verified. Switch-off experiment in Galicia with SQM; methodological template for a step-at-switch-off estimator.}
+}
+
+@article{Kyba2021StreetLighting,
+  author   = {Kyba, Christopher C. M. and Ruby, Ana and Kuechly, Helga U. and Kinzey, Bruce and Miller, Naomi and Sanders, James and Barentine, John and Kleinodt, Ruth and Espey, Brian},
+  title    = {Direct measurement of the contribution of street lighting to satellite observations of nighttime light emissions from urban areas},
+  journal  = {Lighting Research \& Technology},
+  year     = {2021},
+  volume   = {53},
+  number   = {3},
+  pages    = {189--211},
+  doi      = {10.1177/1477153520958463},
+  keywords = {interventions},
+  note     = {verified. Planned switch-off experiment (Fulda): street lights are a minority of emissions.}
+}
+
+@article{BustamanteCalabria2021Lockdown,
+  author   = {Bustamante-Calabria, M{\'a}ximo and S{\'a}nchez de Miguel, Alejandro and Mart{\'i}n-Ruiz, Susana and Ortiz, Jose-Luis and V{\'i}lchez, Jos{\'e} M. and Pelegrina, Alicia and Garc{\'i}a, Antonio and Zamorano, Jaime and Bennie, Jonathan and Gaston, Kevin J.},
+  title    = {Effects of the {COVID-19} Lockdown on Urban Light Emissions: Ground and Satellite Comparison},
+  journal  = {Remote Sensing},
+  year     = {2021},
+  volume   = {13},
+  number   = {2},
+  pages    = {258},
+  doi      = {10.3390/rs13020258},
+  keywords = {interventions, clouds-atmosphere},
+  note     = {verified. Natural experiment; also shows the role of aerosols (PM10) in skyglow.}
+}
+
+@article{Jechow2020Lockdown,
+  author   = {Jechow, Andreas and H{\"o}lker, Franz},
+  title    = {Evidence That Reduced Air and Road Traffic Decreased Artificial Night-Time Skyglow during {COVID-19} Lockdown in {Berlin}, {Germany}},
+  journal  = {Remote Sensing},
+  year     = {2020},
+  volume   = {12},
+  number   = {20},
+  pages    = {3412},
+  doi      = {10.3390/rs12203412},
+  keywords = {interventions},
+  note     = {verified.}
+}
+
+% ---------------------------------------------------------------- skyglow physics and models
+@article{Walker1977,
+  author   = {Walker, M. F.},
+  title    = {The effects of urban lighting on the brightness of the night sky},
+  journal  = {Publications of the Astronomical Society of the Pacific},
+  year     = {1977},
+  volume   = {89},
+  pages    = {405},
+  doi      = {10.1086/130142},
+  keywords = {skyglow-physics},
+  note     = {verified. Walker's law: skyglow ~ population x distance^-2.5; order-of-magnitude expectation for Cies.}
+}
+
+@article{Garstang1986,
+  author   = {Garstang, R. H.},
+  title    = {Model for Artificial Night-Sky Illumination},
+  journal  = {Publications of the Astronomical Society of the Pacific},
+  year     = {1986},
+  volume   = {98},
+  pages    = {364},
+  doi      = {10.1086/131768},
+  keywords = {skyglow-physics},
+  note     = {verified.}
+}
+
+@article{Cinzano2012Propagation,
+  author   = {Cinzano, P. and Falchi, F.},
+  title    = {The propagation of light pollution in the atmosphere},
+  journal  = {Monthly Notices of the Royal Astronomical Society},
+  year     = {2012},
+  volume   = {427},
+  number   = {4},
+  pages    = {3337--3357},
+  doi      = {10.1111/j.1365-2966.2012.21884.x},
+  keywords = {skyglow-physics},
+  note     = {verified.}
+}
+
+@article{Falchi2016Atlas,
+  author   = {Falchi, Fabio and Cinzano, Pierantonio and Duriscoe, Dan and Kyba, Christopher C. M. and Elvidge, Christopher D. and Baugh, Kimberly and Portnov, Boris A. and Rybnikova, Nataliya A. and Furgoni, Riccardo},
+  title    = {The new world atlas of artificial night sky brightness},
+  journal  = {Science Advances},
+  year     = {2016},
+  volume   = {2},
+  number   = {6},
+  pages    = {e1600377},
+  doi      = {10.1126/sciadv.1600377},
+  keywords = {skyglow-physics},
+  note     = {verified.}
+}
+
+@article{BaraLima2018Photons,
+  author   = {Bar{\'a}, Salvador and Lima, Raul C.},
+  title    = {Photons without borders: quantifying light pollution transfer between territories},
+  journal  = {International Journal of Sustainable Lighting},
+  year     = {2018},
+  volume   = {20},
+  number   = {2},
+  pages    = {51--61},
+  doi      = {10.26607/ijsl.v20i2.87},
+  keywords = {skyglow-physics, galicia},
+  note     = {verified. Framework for light transferred to a distant protected area (Cies, Atlantic Islands National Park).}
+}
+
+@article{Krisciunas1991Moon,
+  author   = {Krisciunas, Kevin and Schaefer, Bradley E.},
+  title    = {A model of the brightness of moonlight},
+  journal  = {Publications of the Astronomical Society of the Pacific},
+  year     = {1991},
+  volume   = {103},
+  pages    = {1033},
+  doi      = {10.1086/132921},
+  keywords = {skyglow-physics},
+  note     = {verified. Cited to justify excluding (not modelling) moonlit readings.}
+}
+
+% ---------------------------------------------------------------- measurement, SQM, monitoring
+@article{Hanel2018Measuring,
+  author   = {H{\"a}nel, Andreas and Posch, Thomas and Ribas, Salvador J. and Aub{\'e}, Martin and Duriscoe, Dan and Jechow, Andreas and Kollath, Zolt{\'a}n and Lolkema, Dorien E. and Moore, Chadwick and Schmidt, Norbert and Spoelstra, Henk and Wuchterl, G{\"u}nther and Kyba, Christopher C. M.},
+  title    = {Measuring night sky brightness: methods and challenges},
+  journal  = {Journal of Quantitative Spectroscopy and Radiative Transfer},
+  year     = {2018},
+  volume   = {205},
+  pages    = {278--290},
+  doi      = {10.1016/j.jqsrt.2017.09.008},
+  keywords = {measurement},
+  note     = {verified.}
+}
+
+@article{SanchezDeMiguel2017SQM,
+  author   = {S{\'a}nchez de Miguel, Alejandro and Aub{\'e}, Martin and Zamorano, Jaime and Kocifaj, Miroslav and Roby, Johanne and Tapia, Crist{\'o}bal},
+  title    = {Sky Quality Meter measurements in a colour-changing world},
+  journal  = {Monthly Notices of the Royal Astronomical Society},
+  year     = {2017},
+  volume   = {467},
+  number   = {3},
+  pages    = {2966--2979},
+  doi      = {10.1093/mnras/stx145},
+  keywords = {measurement},
+  note     = {journal, volume, pages and DOI verified; author list from memory - CHECK. Spectral response of the SQM vs LED lighting (relevant: Christmas lights are LED).}
+}
+
+@article{Kyba2015Worldwide,
+  author   = {Kyba, Christopher C. M. and Tong, Kai Pong and Bennie, Jonathan and Birriel, Ignacio and Birriel, Jennifer J. and Cool, Andrew and Danielsen, Arne and Davies, Thomas W. and {den Outer}, Peter N. and Edwards, William and Ehlert, Rainer and Falchi, Fabio and Fischer, J{\"u}rgen and Giacomelli, Andrea and Giubbilini, Francesco and Haaima, Marty and Hesse, Claudia and Heygster, Georg and H{\"o}lker, Franz and Inger, Richard and Jensen, Linsey J. and Kuechly, Helga U. and Kuehn, John and Langill, Phil and Lolkema, Dorien E. and Nagy, Matthew and Nievas, Miguel and Ochi, Nobuaki and Popow, Emil and Posch, Thomas and Puschnig, Johannes and Ruhtz, Thomas and Schmidt, Wim and Schwarz, Robert and Schwope, Axel and Spoelstra, Henk and Tekatch, Anthony and Trueblood, Mark and Walker, Constance E. and Weber, Michael and Welch, Douglas L. and Zamorano, Jaime and Gaston, Kevin J.},
+  title    = {Worldwide variations in artificial skyglow},
+  journal  = {Scientific Reports},
+  year     = {2015},
+  volume   = {5},
+  pages    = {8409},
+  doi      = {10.1038/srep08409},
+  keywords = {measurement, clouds-atmosphere},
+  note     = {verified.}
+}
+
+@article{Posch2018Austria,
+  author   = {Posch, Thomas and Binder, Franz and Puschnig, Johannes},
+  title    = {Systematic measurements of the night sky brightness at 26 locations in {Eastern Austria}},
+  journal  = {Journal of Quantitative Spectroscopy and Radiative Transfer},
+  year     = {2018},
+  volume   = {211},
+  pages    = {144--165},
+  doi      = {10.1016/j.jqsrt.2018.03.010},
+  keywords = {measurement},
+  note     = {verified. Network of SQMs; includes nightly curfew (switch-off) signatures.}
+}
+
+@article{Puschnig2020Circalunar,
+  author   = {Puschnig, Johannes and Wallner, Stefan and Posch, Thomas},
+  title    = {Circalunar variations of the night sky brightness -- an {FFT} perspective on the impact of light pollution},
+  journal  = {Monthly Notices of the Royal Astronomical Society},
+  year     = {2020},
+  volume   = {492},
+  number   = {2},
+  pages    = {2622--2637},
+  doi      = {10.1093/mnras/stz3514},
+  keywords = {measurement},
+  note     = {verified.}
+}
+
+@article{Kyba2023Citizen,
+  author   = {Kyba, Christopher C. M. and Alt{\i}nta{\c{s}}, Yi{\u{g}}it {\"O}ner and Walker, Constance E. and Newhouse, Mark},
+  title    = {Citizen scientists report global rapid reductions in the visibility of stars from 2011 to 2022},
+  journal  = {Science},
+  year     = {2023},
+  volume   = {379},
+  number   = {6629},
+  pages    = {265--268},
+  doi      = {10.1126/science.abq7781},
+  keywords = {measurement},
+  note     = {verified. Motivation.}
+}
+
+% ---------------------------------------------------------------- Galicia
+@article{Bara2016Anthropogenic,
+  author   = {Bar{\'a}, Salvador},
+  title    = {Anthropogenic disruption of the night sky darkness in urban and rural areas},
+  journal  = {Royal Society Open Science},
+  year     = {2016},
+  volume   = {3},
+  number   = {10},
+  pages    = {160541},
+  doi      = {10.1098/rsos.160541},
+  keywords = {galicia, measurement},
+  note     = {verified. Uses the Galician SQM network (incl. MeteoGalicia sites).}
+}
+
+@article{Bara2019Trends,
+  author   = {Bar{\'a}, Salvador and Lima, Raul C. and Zamorano, Jaime},
+  title    = {Monitoring Long-Term Trends in the Anthropogenic Night Sky Brightness},
+  journal  = {Sustainability},
+  year     = {2019},
+  volume   = {11},
+  number   = {11},
+  pages    = {3070},
+  doi      = {10.3390/su11113070},
+  keywords = {galicia, measurement, statistics},
+  note     = {verified.}
+}
+
+% ---------------------------------------------------------------- clouds and atmosphere
+@article{Kyba2011Clouds,
+  author   = {Kyba, Christopher C. M. and Ruhtz, Thomas and Fischer, J{\"u}rgen and H{\"o}lker, Franz},
+  title    = {Cloud Coverage Acts as an Amplifier for Ecological Light Pollution in Urban Ecosystems},
+  journal  = {PLoS ONE},
+  year     = {2011},
+  volume   = {6},
+  number   = {3},
+  pages    = {e17307},
+  doi      = {10.1371/journal.pone.0017307},
+  keywords = {clouds-atmosphere},
+  note     = {verified. Main unmeasured confounder in our design.}
+}
+
+@article{Kyba2012Red,
+  author   = {Kyba, Christopher C. M. and Ruhtz, Thomas and Fischer, J{\"u}rgen and H{\"o}lker, Franz},
+  title    = {Red is the new black: how the colour of urban skyglow varies with cloud cover},
+  journal  = {Monthly Notices of the Royal Astronomical Society},
+  year     = {2012},
+  volume   = {425},
+  number   = {1},
+  pages    = {701--708},
+  doi      = {10.1111/j.1365-2966.2012.21559.x},
+  keywords = {clouds-atmosphere},
+  note     = {verified.}
+}
+
+@article{Jechow2017Clouds,
+  author   = {Jechow, Andreas and Koll{\'a}th, Zolt{\'a}n and Ribas, Salvador J. and Spoelstra, Henk and H{\"o}lker, Franz and Kyba, Christopher C. M.},
+  title    = {Imaging and mapping the impact of clouds on skyglow with all-sky photometry},
+  journal  = {Scientific Reports},
+  year     = {2017},
+  volume   = {7},
+  pages    = {6741},
+  doi      = {10.1038/s41598-017-06998-z},
+  keywords = {clouds-atmosphere},
+  note     = {verified.}
+}
+
+@article{Sciezor2020Clouds,
+  author   = {{\'S}ci{\c{e}}{\.z}or, Tomasz},
+  title    = {The impact of clouds on the brightness of the night sky},
+  journal  = {Journal of Quantitative Spectroscopy and Radiative Transfer},
+  year     = {2020},
+  volume   = {247},
+  pages    = {106962},
+  doi      = {10.1016/j.jqsrt.2020.106962},
+  keywords = {clouds-atmosphere},
+  note     = {verified.}
+}
+
+% ---------------------------------------------------------------- knowledge graphs and ontologies
+@article{Hogan2021KG,
+  author   = {Hogan, Aidan and Blomqvist, Eva and Cochez, Michael and d'Amato, Claudia and {de Melo}, Gerard and Gutierrez, Claudio and Kirrane, Sabrina and Labra Gayo, Jos{\'e} Emilio and Navigli, Roberto and Neumaier, Sebastian and Ngonga Ngomo, Axel-Cyrille and Polleres, Axel and Rashid, Sabbir M. and Rula, Anisa and Schmelzeisen, Lukas and Sequeda, Juan and Staab, Steffen and Zimmermann, Antoine},
+  title    = {Knowledge Graphs},
+  journal  = {ACM Computing Surveys},
+  year     = {2021},
+  volume   = {54},
+  number   = {4},
+  pages    = {1--37},
+  doi      = {10.1145/3447772},
+  keywords = {knowledge-graphs},
+  note     = {verified.}
+}
+
+@article{Janowicz2019SOSA,
+  author   = {Janowicz, Krzysztof and Haller, Armin and Cox, Simon J. D. and Le Phuoc, Danh and Lefran{\c{c}}ois, Maxime},
+  title    = {{SOSA}: A lightweight ontology for sensors, observations, samples, and actuators},
+  journal  = {Journal of Web Semantics},
+  year     = {2019},
+  volume   = {56},
+  pages    = {1--10},
+  doi      = {10.1016/j.websem.2018.06.003},
+  keywords = {knowledge-graphs},
+  note     = {verified.}
+}
+
+@article{Haller2019SSN,
+  author   = {Haller, Armin and Janowicz, Krzysztof and Cox, Simon J. D. and Lefran{\c{c}}ois, Maxime and Taylor, Kerry and Le Phuoc, Danh and Lieberman, Joshua and Garc{\'i}a-Castro, Ra{\'u}l and Atkinson, Rob and Stadler, Claus},
+  title    = {The modular {SSN} ontology: A joint {W3C} and {OGC} standard specifying the semantics of sensors, observations, sampling, and actuation},
+  journal  = {Semantic Web},
+  year     = {2019},
+  volume   = {10},
+  number   = {1},
+  pages    = {9--32},
+  doi      = {10.3233/SW-180320},
+  keywords = {knowledge-graphs},
+  note     = {authors and DOI verified; volume/issue/pages from memory - CHECK.}
+}
+
+@article{Battle2012GeoSPARQL,
+  author   = {Battle, Robert and Kolas, Dave},
+  title    = {Enabling the geospatial {Semantic Web} with {Parliament} and {GeoSPARQL}},
+  journal  = {Semantic Web},
+  year     = {2012},
+  volume   = {3},
+  number   = {4},
+  pages    = {355--370},
+  doi      = {10.3233/SW-2012-0065},
+  keywords = {knowledge-graphs},
+  note     = {verified.}
+}
+
+@misc{W3C2022OWLTime,
+  author       = {Cox, Simon and Little, Chris},
+  title        = {Time Ontology in {OWL}},
+  howpublished = {W3C Candidate Recommendation},
+  year         = {2022},
+  url          = {https://www.w3.org/TR/owl-time/},
+  keywords     = {knowledge-graphs},
+  note         = {CHECK current status/date of the W3C document.}
+}
+
+@misc{Raimond2007Event,
+  author       = {Raimond, Yves and Abdallah, Samer},
+  title        = {The {Event} Ontology},
+  year         = {2007},
+  url          = {http://purl.org/NET/c4dm/event.owl},
+  keywords     = {knowledge-graphs},
+  note         = {CHECK.}
+}
+
+% ---------------------------------------------------------------- statistics
+@article{Bertrand2004DiD,
+  author   = {Bertrand, Marianne and Duflo, Esther and Mullainathan, Sendhil},
+  title    = {How Much Should We Trust Differences-In-Differences Estimates?},
+  journal  = {The Quarterly Journal of Economics},
+  year     = {2004},
+  volume   = {119},
+  number   = {1},
+  pages    = {249--275},
+  doi      = {10.1162/003355304772839588},
+  keywords = {statistics},
+  note     = {verified. Justifies night-level (clustered) inference and placebo calibration.}
+}
+
+@article{Kunsch1989Bootstrap,
+  author   = {K{\"u}nsch, Hans R.},
+  title    = {The Jackknife and the Bootstrap for General Stationary Observations},
+  journal  = {The Annals of Statistics},
+  year     = {1989},
+  volume   = {17},
+  number   = {3},
+  pages    = {1217--1241},
+  doi      = {10.1214/aos/1176347265},
+  keywords = {statistics},
+  note     = {verified.}
+}
+
+@article{Politis1994Stationary,
+  author   = {Politis, Dimitris N. and Romano, Joseph P.},
+  title    = {The Stationary Bootstrap},
+  journal  = {Journal of the American Statistical Association},
+  year     = {1994},
+  volume   = {89},
+  number   = {428},
+  pages    = {1303--1313},
+  doi      = {10.1080/01621459.1994.10476870},
+  keywords = {statistics},
+  note     = {verified.}
+}
+
+@article{Killick2012PELT,
+  author   = {Killick, Rebecca and Fearnhead, Paul and Eckley, Idris A.},
+  title    = {Optimal detection of changepoints with a linear computational cost},
+  journal  = {Journal of the American Statistical Association},
+  year     = {2012},
+  volume   = {107},
+  number   = {500},
+  pages    = {1590--1598},
+  doi      = {10.1080/01621459.2012.737745},
+  keywords = {statistics},
+  note     = {title/authors verified (arXiv:1101.1438); volume/pages from memory - CHECK.}
+}
+
+@article{Holm1979,
+  author   = {Holm, Sture},
+  title    = {A Simple Sequentially Rejective Multiple Test Procedure},
+  journal  = {Scandinavian Journal of Statistics},
+  year     = {1979},
+  volume   = {6},
+  number   = {2},
+  pages    = {65--70},
+  keywords = {statistics},
+  note     = {No DOI (JSTOR 4615733). CHECK.}
+}
+
+@book{Good2005Permutation,
+  author    = {Good, Phillip I.},
+  title     = {Permutation, Parametric, and Bootstrap Tests of Hypotheses},
+  edition   = {3},
+  publisher = {Springer},
+  address   = {New York},
+  year      = {2005},
+  keywords  = {statistics},
+  note      = {CHECK DOI.}
+}
+
+@book{Efron1993Bootstrap,
+  author    = {Efron, Bradley and Tibshirani, Robert J.},
+  title     = {An Introduction to the Bootstrap},
+  publisher = {Chapman \& Hall},
+  address   = {New York},
+  year      = {1993},
+  keywords  = {statistics},
+  note      = {CHECK DOI.}
+}
+
+@book{Westfall1993Resampling,
+  author    = {Westfall, Peter H. and Young, S. Stanley},
+  title     = {Resampling-Based Multiple Testing: Examples and Methods for p-Value Adjustment},
+  publisher = {John Wiley \& Sons},
+  address   = {New York},
+  year      = {1993},
+  keywords  = {statistics},
+  note      = {Wiley Series in Probability and Statistics. Basis of the max-T correction of the change-point scan.}
+}
+
+@article{DerSimonian1986Meta,
+  author   = {DerSimonian, Rebecca and Laird, Nan},
+  title    = {Meta-analysis in clinical trials},
+  journal  = {Controlled Clinical Trials},
+  year     = {1986},
+  volume   = {7},
+  number   = {3},
+  pages    = {177--188},
+  doi      = {10.1016/0197-2456(86)90046-2},
+  keywords = {statistics},
+  note     = {Random-effects pooling of the season estimates. verified (Crossref)}
+}
+
+@article{Higgins2002I2,
+  author   = {Higgins, Julian P. T. and Thompson, Simon G.},
+  title    = {Quantifying heterogeneity in a meta-analysis},
+  journal  = {Statistics in Medicine},
+  year     = {2002},
+  volume   = {21},
+  number   = {11},
+  pages    = {1539--1558},
+  doi      = {10.1002/sim.1186},
+  keywords = {statistics},
+  note     = {I-squared heterogeneity statistic. verified (Crossref)}
+}
+
+@article{Bara2015Zernike,
+  author   = {Bar{\'a}, Salvador and Tilve, V{\'i}ctor and Nievas, Miguel and {S{\'a}nchez de Miguel}, Alejandro and Zamorano, Jaime},
+  title    = {Zernike power spectra of clear and cloudy light-polluted urban night skies},
+  journal  = {Applied Optics},
+  year     = {2015},
+  volume   = {54},
+  number   = {13},
+  pages    = {4120},
+  doi      = {10.1364/AO.54.004120},
+  keywords = {clouds, skyglow},
+  note     = {Cloud cover acts multiplicatively and makes the urban night sky much brighter than on clear nights. verified (Crossref; only first page registered)}
+}
+
+% ---- Recent literature 2021-2026 (OpenAlex search, Crossref-verified 2026-12-15) ----
+@article{Falchi2023Light, author = {Falchi, Fabio and Bará, Salvador}, title = {{Light pollution is skyrocketing}}, journal = {Science}, year = {2023}, volume = {379}, number = {6629}, pages = {234--235}, doi = {10.1126/science.adf4952}}
+@article{Bara2023Artificial, author = {Bará, Salvador and Falchi, Fabio}, title = {{Artificial light at night: a global disruptor of the night-time environment}}, journal = {Philosophical Transactions of the Royal Society B: Biological Sciences}, year = {2023}, volume = {378}, number = {1892}, pages = {20220352}, doi = {10.1098/rstb.2022.0352}}
+@article{Shah2025Clouds, author = {Shah, Farhan R. and Peletier, Reynier F. and Noel-Storr, Jake and {van der Geest}, Dirk and Jurriens, Theo and Hänel, Andreas and Hoffmann, Tobias and Cordes, Lisa and Will, Robin and Rietze, Athleen Selma and Gehlen, Matti and Kjeldsen, Hans and Nazzari, Cristina and Poppe, Björn}, title = {{Beyond the clouds: advanced data analysis of a Dutch sky quality meter network}}, journal = {Monthly Notices of the Royal Astronomical Society}, year = {2025}, volume = {542}, number = {1}, pages = {272--292}, doi = {10.1093/mnras/staf1200}}
+@article{Robles2026Multiband, author = {Robles, José and Zamorano, Jaime and Pascual, Sergio}, title = {{Multi-band zenith amplification factor of Madrid night sky brightness under overcast conditions}}, journal = {Journal of Quantitative Spectroscopy and Radiative Transfer}, year = {2026}, volume = {355}, pages = {109886}, doi = {10.1016/j.jqsrt.2026.109886}}
+@article{Kocifaj2025Allsky, author = {Kocifaj, Miroslav and Falchi, Fabio and Kundracik, František}, title = {{An all-sky light pollution model for global-scale applications that embraces a full range of cloud distributions}}, journal = {Proceedings of the National Academy of Sciences}, year = {2025}, volume = {122}, number = {44}, pages = {e2508001122}, doi = {10.1073/pnas.2508001122}}
+@article{Sciezor2021Effect, author = {Ściężor, Tomasz}, title = {{Effect of street lighting on the urban and rural night-time radiance and the brightness of the night sky}}, journal = {Remote Sensing}, year = {2021}, volume = {13}, number = {9}, pages = {1654}, doi = {10.3390/rs13091654}}
+@article{Zamorano2023Controlling, author = {Zamorano, Jaime and Bará, Salvador and Barco, Manuel and García, Cristóbal and Caballero, Antonio Luis}, title = {{Controlling the artificial radiance of the night sky: the Añora urban laboratory}}, journal = {Journal of Quantitative Spectroscopy and Radiative Transfer}, year = {2023}, volume = {296}, pages = {108454}, doi = {10.1016/j.jqsrt.2022.108454}}
+@article{Ramirez2023Human, author = {Ramírez, Francisco and Cordón, Yago and García, Diego and Rodríguez, Airam and Coll, Marta and Davis, Lloyd S. and Chiaradia, Andre and Carrasco, Josep L.}, title = {{Large-scale human celebrations increase global light pollution}}, journal = {People and Nature}, year = {2023}, volume = {5}, number = {5}, pages = {1552--1560}, doi = {10.1002/pan3.10520}}
+@article{Jechow2024There, author = {Jechow, Andreas}, title = {{Let there be skyglow: light pollution from a large outdoor music festival (Lollapalooza Berlin 2016)}}, journal = {Scientific Reports}, year = {2024}, volume = {14}, number = {1}, pages = {11725}, doi = {10.1038/s41598-024-62448-7}}
+@article{Puschnig2022Trends, author = {Puschnig, Johannes and Wallner, Stefan and Schwope, Axel and Näslund, Magnus}, title = {{Long-term trends of light pollution assessed from SQM measurements and an empirical atmospheric model}}, journal = {Monthly Notices of the Royal Astronomical Society}, year = {2022}, volume = {518}, number = {3}, pages = {4449--4465}, doi = {10.1093/mnras/stac3003}}
+@article{Fiorentin2022Trends, author = {Fiorentin, Pietro and Binotto, Renata and Cavazzani, Stefano and Bertolo, Andrea and Ortolani, Sergio and Saviane, Ivo}, title = {{Long-time trends in night sky brightness and ageing of SQM radiometers}}, journal = {Remote Sensing}, year = {2022}, volume = {14}, number = {22}, pages = {5787}, doi = {10.3390/rs14225787}}
+@article{Labrousse2025Quantifying, author = {Labrousse, Camille and Haspel, Carynelisa and Levin, Noam}, title = {{Quantifying the impact of the transition to LED lighting on night sky brightness and colour using ground-based measurements and satellite imagery}}, journal = {Journal of Quantitative Spectroscopy and Radiative Transfer}, year = {2025}, volume = {340}, pages = {109450}, doi = {10.1016/j.jqsrt.2025.109450}}
+@article{Sanders2021Metaanalysis, author = {Sanders, Dirk and Frago, Enric and Kehoe, Rachel and Patterson, Christophe and Gaston, Kevin J.}, title = {{A meta-analysis of biological impacts of artificial light at night}}, journal = {Nature Ecology \& Evolution}, year = {2021}, volume = {5}, number = {1}, pages = {74--81}, doi = {10.1038/s41559-020-01322-x}}
+@article{Car2022Geosparql, author = {Car, Nicholas J. and Homburg, Timo}, title = {{GeoSPARQL 1.1: motivations, details and applications of the decadal update to the most important geospatial LOD standard}}, journal = {ISPRS International Journal of Geo-Information}, year = {2022}, volume = {11}, number = {2}, pages = {117}, doi = {10.3390/ijgi11020117}}
+@article{Wu2024Use, author = {Wu, Jiantao and Orlandi, Fabrizio and O'Sullivan, Declan and Dev, Soumyabrata}, title = {{On the use of virtual knowledge graphs to improve environmental sensor data accessibility}}, journal = {IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing}, year = {2024}, volume = {17}, pages = {6671--6682}, doi = {10.1109/JSTARS.2024.3370389}}
+@article{Roth2023Trending, author = {Roth, Jonathan and Sant'Anna, Pedro H. C. and Bilinski, Alyssa and Poe, John}, title = {{What's trending in difference-in-differences? A synthesis of the recent econometrics literature}}, journal = {Journal of Econometrics}, year = {2023}, volume = {235}, number = {2}, pages = {2218--2244}, doi = {10.1016/j.jeconom.2023.03.008}}
+@article{Borenstein2024Avoiding, author = {Borenstein, Michael}, title = {{Avoiding common mistakes in meta-analysis: understanding the distinct roles of Q, I-squared, tau-squared, and the prediction interval in reporting heterogeneity}}, journal = {Research Synthesis Methods}, year = {2024}, volume = {15}, number = {2}, pages = {354--368}, doi = {10.1002/jrsm.1678}}
+@article{Bara2023Modeling, author = {Bará, Salvador and Bao-Varela, Carmen and Kocifaj, Miroslav}, title = {{Modeling the artificial night sky brightness at short distances from streetlights}}, journal = {Journal of Quantitative Spectroscopy and Radiative Transfer}, year = {2023}, volume = {296}, pages = {108456}, doi = {10.1016/j.jqsrt.2022.108456}}
+@article{Kocifaj2025Generalizing, author = {Kocifaj, Miroslav and Falchi, Fabio}, title = {{Generalizing the world atlas of artificial night sky brightness to encompass a wide range of sky states}}, journal = {Monthly Notices of the Royal Astronomical Society: Letters}, year = {2025}, volume = {542}, number = {1}, pages = {L154--L157}, doi = {10.1093/mnrasl/slaf083}}

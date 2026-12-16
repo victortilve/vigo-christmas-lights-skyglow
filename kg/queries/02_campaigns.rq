@@ -1,0 +1,10 @@
+# Campaign boundaries, used to define the lights-free control nights.
+PREFIX vcl: <http://example.org/vcl#>
+
+SELECT ?campaign ?start ?end
+WHERE {
+  ?campaign a vcl:ChristmasLightingCampaign ;
+            vcl:campaignStart ?start ;
+            vcl:campaignEnd ?end .
+}
+ORDER BY ?start

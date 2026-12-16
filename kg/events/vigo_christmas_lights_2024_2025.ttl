@@ -1,0 +1,780 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix dul: <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+@prefix event: <http://purl.org/NET/c4dm/event.owl#> .
+@prefix geo: <http://www.opengis.net/ont/geosparql#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix time: <http://www.w3.org/2006/time#> .
+@prefix vcl: <http://example.org/vcl#> .
+@prefix wd: <http://www.wikidata.org/entity/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+vcl:campaign_2024_2025 a vcl:ChristmasLightingCampaign,
+        event:Event ;
+    rdfs:label "Vigo Christmas lighting campaign 2024-2025"@en,
+        "Navidad en Vigo 2024-2025"@es ;
+    vcl:campaignEnd "2025-01-12"^^xsd:date ;
+    vcl:campaignStart "2024-11-16"^^xsd:date ;
+    vcl:isPartOf vcl:VigoChristmasLights ;
+    vcl:scheduleSource vcl:source_2024_2025 ;
+    dcterms:publisher wd:Q18221282 ;
+    dul:hasLocation wd:Q8745 ;
+    dul:hasPart vcl:night_2024-11-16,
+        vcl:night_2024-11-17,
+        vcl:night_2024-11-18,
+        vcl:night_2024-11-19,
+        vcl:night_2024-11-20,
+        vcl:night_2024-11-21,
+        vcl:night_2024-11-22,
+        vcl:night_2024-11-23,
+        vcl:night_2024-11-24,
+        vcl:night_2024-11-25,
+        vcl:night_2024-11-26,
+        vcl:night_2024-11-27,
+        vcl:night_2024-11-28,
+        vcl:night_2024-11-29,
+        vcl:night_2024-11-30,
+        vcl:night_2024-12-01,
+        vcl:night_2024-12-02,
+        vcl:night_2024-12-03,
+        vcl:night_2024-12-04,
+        vcl:night_2024-12-05,
+        vcl:night_2024-12-06,
+        vcl:night_2024-12-07,
+        vcl:night_2024-12-08,
+        vcl:night_2024-12-09,
+        vcl:night_2024-12-10,
+        vcl:night_2024-12-11,
+        vcl:night_2024-12-12,
+        vcl:night_2024-12-13,
+        vcl:night_2024-12-14,
+        vcl:night_2024-12-15,
+        vcl:night_2024-12-16,
+        vcl:night_2024-12-17,
+        vcl:night_2024-12-18,
+        vcl:night_2024-12-19,
+        vcl:night_2024-12-20,
+        vcl:night_2024-12-21,
+        vcl:night_2024-12-22,
+        vcl:night_2024-12-23,
+        vcl:night_2024-12-24,
+        vcl:night_2024-12-25,
+        vcl:night_2024-12-26,
+        vcl:night_2024-12-27,
+        vcl:night_2024-12-28,
+        vcl:night_2024-12-29,
+        vcl:night_2024-12-30,
+        vcl:night_2024-12-31,
+        vcl:night_2025-01-01,
+        vcl:night_2025-01-02,
+        vcl:night_2025-01-03,
+        vcl:night_2025-01-04,
+        vcl:night_2025-01-05,
+        vcl:night_2025-01-06,
+        vcl:night_2025-01-07,
+        vcl:night_2025-01-08,
+        vcl:night_2025-01-09,
+        vcl:night_2025-01-10,
+        vcl:night_2025-01-11,
+        vcl:night_2025-01-12 ;
+    geo:asWKT "POINT(-8.727501 42.240278)"^^geo:wktLiteral .
+
+vcl:night_2024-11-16 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-11-16"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-16_interval .
+
+vcl:night_2024-11-16_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-16T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-17T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-17 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-11-17"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-17_interval .
+
+vcl:night_2024-11-17_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-17T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-17T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-18 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-11-18"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-18_interval .
+
+vcl:night_2024-11-18_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-18T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-18T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-19 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-11-19"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-19_interval .
+
+vcl:night_2024-11-19_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-19T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-19T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-20 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-11-20"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-20_interval .
+
+vcl:night_2024-11-20_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-20T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-20T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-21 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-11-21"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-21_interval .
+
+vcl:night_2024-11-21_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-21T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-22T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-22 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-11-22"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-22_interval .
+
+vcl:night_2024-11-22_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-22T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-23T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-23 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-11-23"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-23_interval .
+
+vcl:night_2024-11-23_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-23T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-24T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-24 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-11-24"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-24_interval .
+
+vcl:night_2024-11-24_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-24T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-24T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-25 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-11-25"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-25_interval .
+
+vcl:night_2024-11-25_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-25T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-25T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-26 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-11-26"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-26_interval .
+
+vcl:night_2024-11-26_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-26T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-26T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-27 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-11-27"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-27_interval .
+
+vcl:night_2024-11-27_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-27T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-27T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-28 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-11-28"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-28_interval .
+
+vcl:night_2024-11-28_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-28T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-29T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-29 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-11-29"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-29_interval .
+
+vcl:night_2024-11-29_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-29T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-30T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-11-30 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-11-30"^^xsd:date ;
+    time:hasTime vcl:night_2024-11-30_interval .
+
+vcl:night_2024-11-30_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-11-30T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-01T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-01 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-01"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-01_interval .
+
+vcl:night_2024-12-01_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-01T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-01T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-02 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-02"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-02_interval .
+
+vcl:night_2024-12-02_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-02T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-02T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-03 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-03"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-03_interval .
+
+vcl:night_2024-12-03_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-03T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-03T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-04 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-04"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-04_interval .
+
+vcl:night_2024-12-04_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-04T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-04T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-05 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-05"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-05_interval .
+
+vcl:night_2024-12-05_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-05T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-06T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-06 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-06"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-06_interval .
+
+vcl:night_2024-12-06_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-06T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-07T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-07 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-07"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-07_interval .
+
+vcl:night_2024-12-07_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-07T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-08T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-08 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-08"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-08_interval .
+
+vcl:night_2024-12-08_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-08T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-08T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-09 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-09"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-09_interval .
+
+vcl:night_2024-12-09_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-09T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-09T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-10 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-10"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-10_interval .
+
+vcl:night_2024-12-10_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-10T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-10T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-11 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-11"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-11_interval .
+
+vcl:night_2024-12-11_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-11T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-11T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-12 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-12"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-12_interval .
+
+vcl:night_2024-12-12_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-12T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-13T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-13 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-13"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-13_interval .
+
+vcl:night_2024-12-13_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-13T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-14T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-14 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-14"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-14_interval .
+
+vcl:night_2024-12-14_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-14T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-15T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-15 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-15"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-15_interval .
+
+vcl:night_2024-12-15_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-15T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-15T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-16 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-16"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-16_interval .
+
+vcl:night_2024-12-16_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-16T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-16T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-17 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-17"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-17_interval .
+
+vcl:night_2024-12-17_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-17T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-17T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-18 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-18"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-18_interval .
+
+vcl:night_2024-12-18_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-18T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-18T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-19 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-19"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-19_interval .
+
+vcl:night_2024-12-19_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-19T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-20T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-20 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-20"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-20_interval .
+
+vcl:night_2024-12-20_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-20T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-21T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-21 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-21"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-21_interval .
+
+vcl:night_2024-12-21_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-21T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-22T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-22 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-22"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-22_interval .
+
+vcl:night_2024-12-22_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-22T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-22T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-23 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:AllNightSchedule ;
+    dcterms:date "2024-12-23"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-23_interval .
+
+vcl:night_2024-12-23_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-23T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-24T07:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-24 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:AllNightSchedule ;
+    dcterms:date "2024-12-24"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-24_interval .
+
+vcl:night_2024-12-24_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-24T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-25T07:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-25 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:AllNightSchedule ;
+    dcterms:date "2024-12-25"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-25_interval .
+
+vcl:night_2024-12-25_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-25T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-26T07:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-26 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-26"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-26_interval .
+
+vcl:night_2024-12-26_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-26T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-27T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-27 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-27"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-27_interval .
+
+vcl:night_2024-12-27_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-27T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-28T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-28 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2024-12-28"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-28_interval .
+
+vcl:night_2024-12-28_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-28T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-29T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-29 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2024-12-29"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-29_interval .
+
+vcl:night_2024-12-29_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-29T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-29T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-30 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:AllNightSchedule ;
+    dcterms:date "2024-12-30"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-30_interval .
+
+vcl:night_2024-12-30_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-30T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-31T07:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2024-12-31 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:AllNightSchedule ;
+    dcterms:date "2024-12-31"^^xsd:date ;
+    time:hasTime vcl:night_2024-12-31_interval .
+
+vcl:night_2024-12-31_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2024-12-31T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-01T07:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-01 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:AllNightSchedule ;
+    dcterms:date "2025-01-01"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-01_interval .
+
+vcl:night_2025-01-01_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-01T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-02T07:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-02 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2025-01-02"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-02_interval .
+
+vcl:night_2025-01-02_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-02T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-03T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-03 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2025-01-03"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-03_interval .
+
+vcl:night_2025-01-03_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-03T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-04T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-04 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2025-01-04"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-04_interval .
+
+vcl:night_2025-01-04_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-04T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-05T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-05 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:AllNightSchedule ;
+    dcterms:date "2025-01-05"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-05_interval .
+
+vcl:night_2025-01-05_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-05T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-06T07:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-06 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:AllNightSchedule ;
+    dcterms:date "2025-01-06"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-06_interval .
+
+vcl:night_2025-01-06_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-06T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-07T07:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-07 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2025-01-07"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-07_interval .
+
+vcl:night_2025-01-07_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-07T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-07T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-08 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2025-01-08"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-08_interval .
+
+vcl:night_2025-01-08_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-08T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-08T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-09 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2025-01-09"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-09_interval .
+
+vcl:night_2025-01-09_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-09T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-10T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-10 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2025-01-10"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-10_interval .
+
+vcl:night_2025-01-10_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-10T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-11T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-11 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekendSchedule ;
+    dcterms:date "2025-01-11"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-11_interval .
+
+vcl:night_2025-01-11_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-11T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-12T01:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:night_2025-01-12 a vcl:LightingNight,
+        event:Event ;
+    vcl:scheduleType vcl:WeekdaySchedule ;
+    dcterms:date "2025-01-12"^^xsd:date ;
+    time:hasTime vcl:night_2025-01-12_interval .
+
+vcl:night_2025-01-12_interval a time:ProperInterval ;
+    time:hasBeginning [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-12T17:00:00Z"^^xsd:dateTimeStamp ] ;
+    time:hasEnd [ a time:Instant ;
+            time:inXSDDateTimeStamp "2025-01-12T23:00:00Z"^^xsd:dateTimeStamp ] .
+
+vcl:source_2024_2025 a vcl:ScheduleSource ;
+    vcl:verified false ;
+    rdfs:comment "Theoretical schedule announced by the City Council (press releases), encoded in the TFM-IA knowledge graph. Not verified against telemetry."@en .
+

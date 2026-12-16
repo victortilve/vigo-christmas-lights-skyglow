@@ -1,0 +1,13 @@
+@prefix vcl: <http://example.org/vcl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://example.org#SQM_Campolongo_PON_42.425896_-8.643984> vcl:distanceToLightsKm 21.93 .
+
+<http://example.org#SQM_Forcarei_FOR_42.610943_-8.370965> vcl:distanceToLightsKm 50.67 .
+
+<http://example.org#SQM_IllaOns_ONS_42.382084_-8.936188> vcl:distanceToLightsKm 23.64 .
+
+<http://example.org#SQM_IllasCies_CIE_42.213900_-8.906000> vcl:distanceToLightsKm 15.16 .
+
+<http://example.org#SQM_PortoVigo_VIG_42.241670_-8.727587> vcl:distanceToLightsKm 0.46 .
+

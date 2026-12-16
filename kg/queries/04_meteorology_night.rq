@@ -1,0 +1,14 @@
+# Meteorological covariates recorded at night at the SQM sites.
+PREFIX vcl:  <http://example.org/vcl#>
+PREFIX sosa: <http://www.w3.org/ns/sosa/>
+
+SELECT ?sensor ?time ?property ?value
+WHERE {
+  ?obs sosa:observedProperty ?property ;
+       sosa:madeBySensor ?sensor ;
+       sosa:resultTime ?time ;
+       sosa:hasSimpleResult ?value ;
+       vcl:sunAltitude ?sunAlt .
+  FILTER (?property != vcl:NightSkyBrightness)
+  FILTER (?sunAlt <= -12)
+}

@@ -1,0 +1,37 @@
+# Pre-specified analysis parameters. Changing anything here after seeing the
+# 2025-26 (or later) results must be reported as a deviation in the paper.
+
+selection:
+  sun_max_altitude_deg: -18.0     # astronomical night
+  moon_max_altitude_deg: 0.0      # Moon below the horizon; moonlit readings are discarded, never modelled
+  valid_mag_range: [10.0, 23.0]   # physically plausible SQM readings (mag/arcsec^2)
+  missing_values: [-9999, 0]      # MeteoGalicia: -9999 = missing, 0 = outside its night flag
+
+event_study:
+  target: porto_vigo
+  secondary: illas_cies
+  primary_reference: forcarei
+  alt_references: [illa_ons]
+  schedule_types: [WeekdaySchedule]         # primary hypothesis: Sun-Wed switch-off
+  exploratory_schedule_types: [WeekendSchedule]
+  window_minutes: 90                        # w: minutes before/after the switch-off instant
+  min_readings_per_side: 4                  # at 10-min cadence
+  control_nights:                           # nights without lights used as counterfactual
+    weeks_before_campaign: 4
+    weeks_after_campaign: 4
+  placebo_offsets_minutes: [-180, -150, -120, 120, 150]  # fake switch-off instants on lights nights
+  scan_offsets_minutes: [-120, 120, 10]     # start, stop, step for the change-point scan
+  n_permutations: 10000
+  n_bootstrap: 10000
+  alpha: 0.05
+  random_seed: 20261215
+
+seasons:
+  confirmatory: ["2025_2026"]               # held out: not used to choose methods
+  exploratory: ["2023_2024", "2024_2025"]
+
+meteorology:
+  covariates: [RelativeHumidity, DewPointDepression, Precipitation]
+  clear_sky_filter:
+    max_relative_humidity: 90
+    max_precipitation_mm: 0.0

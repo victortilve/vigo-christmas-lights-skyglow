@@ -1,0 +1,65 @@
+@prefix vcl:     <http://example.org/vcl#> .
+@prefix ex:      <http://example.org#> .
+@prefix sosa:    <http://www.w3.org/ns/sosa/> .
+@prefix geo:     <http://www.opengis.net/ont/geosparql#> .
+@prefix sf:      <http://www.opengis.net/ont/sf#> .
+@prefix wgs84:   <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf:    <http://xmlns.com/foaf/0.1/> .
+
+# Sensors of the MeteoGalicia SQM network used in this study.
+# IRIs are kept identical to the TFM-IA graph (SensoresSQM-Meteogalicia.ttl)
+# so that both graphs can be merged. Distances to Porta do Sol are derived by
+# analysis/map_sensors.py into kg/derived/distances_to_centre.ttl.
+
+ex:SQM_Network_MeteoGalicia a sosa:Platform ;
+    rdfs:label "MeteoGalicia SQM network"@en ;
+    foaf:homepage <https://www.meteogalicia.gal/web/ica/brillo-do-ceo> .
+
+ex:SQM_PortoVigo_VIG_42.241670_-8.727587 a sosa:Sensor, ex:SQM_LR ;
+    rdfs:label "SQM Porto de Vigo (VIG)" ;
+    dcterms:isPartOf ex:SQM_Network_MeteoGalicia ;
+    sosa:observes vcl:NightSkyBrightness ;
+    vcl:studyRole vcl:TargetSite ;
+    geo:hasGeometry [ a sf:Point ;
+        geo:asWKT "POINT(-8.727587 42.241670)"^^geo:wktLiteral ;
+        wgs84:alt "7"^^xsd:decimal ] .
+
+ex:SQM_IllasCies_CIE_42.213900_-8.906000 a sosa:Sensor, ex:SQM_LR ;
+    rdfs:label "SQM Illas Cíes (CIE)" ;
+    dcterms:isPartOf ex:SQM_Network_MeteoGalicia ;
+    sosa:observes vcl:NightSkyBrightness ;
+    vcl:studyRole vcl:SecondarySite ;
+    geo:hasGeometry [ a sf:Point ;
+        geo:asWKT "POINT(-8.906000 42.213900)"^^geo:wktLiteral ;
+        wgs84:alt "25"^^xsd:decimal ] .
+
+ex:SQM_Forcarei_FOR_42.610943_-8.370965 a sosa:Sensor, ex:SQM_LR ;
+    rdfs:label "SQM Forcarei (FOR)" ;
+    dcterms:isPartOf ex:SQM_Network_MeteoGalicia ;
+    sosa:observes vcl:NightSkyBrightness ;
+    vcl:studyRole vcl:ControlSite ;
+    geo:hasGeometry [ a sf:Point ;
+        geo:asWKT "POINT(-8.370965 42.610943)"^^geo:wktLiteral ;
+        wgs84:alt "674"^^xsd:decimal ] .
+
+# Campolongo (Pontevedra) is NOT a clean control: Pontevedra runs its own
+# Christmas lighting. Kept for sensitivity analyses only.
+ex:SQM_Campolongo_PON_42.425896_-8.643984 a sosa:Sensor, ex:SQM_LR ;
+    rdfs:label "SQM Campolongo (PON)" ;
+    dcterms:isPartOf ex:SQM_Network_MeteoGalicia ;
+    sosa:observes vcl:NightSkyBrightness ;
+    geo:hasGeometry [ a sf:Point ;
+        geo:asWKT "POINT(-8.643984 42.425896)"^^geo:wktLiteral ;
+        wgs84:alt "20"^^xsd:decimal ] .
+
+ex:SQM_IllaOns_ONS_42.382084_-8.936188 a sosa:Sensor, ex:SQM_LR ;
+    rdfs:label "SQM Illa de Ons (ONS)" ;
+    dcterms:isPartOf ex:SQM_Network_MeteoGalicia ;
+    sosa:observes vcl:NightSkyBrightness ;
+    vcl:studyRole vcl:ControlSite ;
+    geo:hasGeometry [ a sf:Point ;
+        geo:asWKT "POINT(-8.936188 42.382084)"^^geo:wktLiteral ;
+        wgs84:alt "121"^^xsd:decimal ] .

@@ -1,0 +1,119 @@
+@prefix vcl:   <http://example.org/vcl#> .
+@prefix geo:   <http://www.opengis.net/ont/geosparql#> .
+@prefix sf:    <http://www.opengis.net/ont/sf#> .
+@prefix wgs84: <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix dul:   <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+@prefix rdfs:  <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+# Places with Christmas lighting in Vigo (main elements of the installation).
+# Built by tools/build_lighting_places.py. Geometries: (c) OpenStreetMap contributors
+# (ODbL), read from the Overture Maps release 2026-11-18.0. Altitudes: AWS Terrain Tiles
+# (Copernicus EU-DEM in Spain), ground level in metres; median of vertices for lines
+# and polygons. The positions describe where each element was installed, not its size.
+
+vcl:LightingElement a rdfs:Class ;
+    rdfs:label "Christmas lighting element"@en .
+
+vcl:ChristmasLightingPlaces a dul:Collection ;
+    rdfs:label "Places with Christmas lighting in Vigo"@en ;
+    rdfs:label "Lugares con iluminación navideña en Vigo"@es .
+
+vcl:ChristmasTree_PortaDoSol a vcl:LightingElement, dul:Place, geo:Feature ;
+    rdfs:label "Christmas tree"@en ;
+    rdfs:label "Árbore de Nadal"@gl ;
+    vcl:elementType vcl:ChristmasTree ;
+    dul:isMemberOf vcl:ChristmasLightingPlaces ;
+    dul:isLocationOf vcl:VigoChristmasLights ;
+    rdfs:comment "Porta do Sol (OSM relation 20016804), as vcl:PortaDoSol"@en ;
+    rdfs:seeAlso <https://www.openstreetmap.org/relation/20016804> ;
+    geo:hasGeometry vcl:ChristmasTree_PortaDoSol_geom .
+
+vcl:ChristmasTree_PortaDoSol_geom a sf:Point ;
+    geo:asWKT "POINT (-8.7252633 42.2379176)"^^geo:wktLiteral ;
+    wgs84:alt "31"^^xsd:decimal ;
+    dcterms:source "OpenStreetMap via Overture Maps; altitude from AWS Terrain Tiles (EU-DEM)" .
+
+vcl:GiftBox_GranViaUrzaiz a vcl:LightingElement, dul:Place, geo:Feature ;
+    rdfs:label "Gift box"@en ;
+    rdfs:label "Caixa de agasallo"@gl ;
+    vcl:elementType vcl:GiftBox ;
+    dul:isMemberOf vcl:ChristmasLightingPlaces ;
+    dul:isLocationOf vcl:VigoChristmasLights ;
+    rdfs:comment "Junction of Avenida da Gran Vía and Rúa de Urzáiz (shared OSM node)"@en ;
+    rdfs:seeAlso <https://www.openstreetmap.org/way/1158874689> ,
+        <https://www.openstreetmap.org/way/1224652804> ,
+        <https://www.openstreetmap.org/way/346963061> ,
+        <https://www.openstreetmap.org/way/47063201> ;
+    geo:hasGeometry vcl:GiftBox_GranViaUrzaiz_geom .
+
+vcl:GiftBox_GranViaUrzaiz_geom a sf:Point ;
+    geo:asWKT "POINT (-8.7164638 42.2344448)"^^geo:wktLiteral ;
+    wgs84:alt "64"^^xsd:decimal ;
+    dcterms:source "OpenStreetMap via Overture Maps; altitude from AWS Terrain Tiles (EU-DEM)" .
+
+vcl:Decorations_PolicarpoSanz a vcl:LightingElement, dul:Place, geo:Feature ;
+    rdfs:label "Decorative elements along Rúa Policarpo Sanz"@en ;
+    rdfs:label "Elementos decorativos da Rúa Policarpo Sanz"@gl ;
+    vcl:elementType vcl:StreetDecoration ;
+    dul:isMemberOf vcl:ChristmasLightingPlaces ;
+    dul:isLocationOf vcl:VigoChristmasLights ;
+    rdfs:comment "Rúa Policarpo Sanz (merged OSM ways)"@en ;
+    rdfs:seeAlso <https://www.openstreetmap.org/way/1004613577> ,
+        <https://www.openstreetmap.org/way/121915764> ,
+        <https://www.openstreetmap.org/way/1323729002> ,
+        <https://www.openstreetmap.org/way/149298826> ,
+        <https://www.openstreetmap.org/way/23809573> ;
+    geo:hasGeometry vcl:Decorations_PolicarpoSanz_geom .
+
+vcl:Decorations_PolicarpoSanz_geom a sf:LineString ;
+    geo:asWKT "LINESTRING (-8.7204434 42.2376712, -8.7206388 42.2376617, -8.7206856 42.2376591, -8.7213944 42.237619, -8.7217685 42.2375978, -8.7218174 42.237595, -8.7219445 42.2375881, -8.7220508 42.2375819, -8.7226769 42.2375452, -8.7229078 42.2375326, -8.7229538 42.2375301, -8.7231036 42.2375348, -8.7232512 42.237551, -8.7235027 42.2375903, -8.7236019 42.2376059, -8.7237487 42.2376344, -8.7241707 42.2377169, -8.7245414 42.2377896)"^^geo:wktLiteral ;
+    wgs84:alt "32"^^xsd:decimal ;
+    dcterms:source "OpenStreetMap via Overture Maps; altitude from AWS Terrain Tiles (EU-DEM)" .
+
+vcl:FerrisWheel_ColonCompostela a vcl:LightingElement, dul:Place, geo:Feature ;
+    rdfs:label "Ferris wheel"@en ;
+    rdfs:label "Noria"@gl ;
+    vcl:elementType vcl:FerrisWheel ;
+    dul:isMemberOf vcl:ChristmasLightingPlaces ;
+    dul:isLocationOf vcl:VigoChristmasLights ;
+    rdfs:comment "Junction of Rúa Colón and Praza de Compostela (shared OSM node)"@en ;
+    rdfs:seeAlso <https://www.openstreetmap.org/way/36991778> ,
+        <https://www.openstreetmap.org/way/31533543> ;
+    geo:hasGeometry vcl:FerrisWheel_ColonCompostela_geom .
+
+vcl:FerrisWheel_ColonCompostela_geom a sf:Point ;
+    geo:asWKT "POINT (-8.7205892 42.2392634)"^^geo:wktLiteral ;
+    wgs84:alt "18"^^xsd:decimal ;
+    dcterms:source "OpenStreetMap via Overture Maps; altitude from AWS Terrain Tiles (EU-DEM)" .
+
+vcl:Bauble_FarolaPrincipe a vcl:LightingElement, dul:Place, geo:Feature ;
+    rdfs:label "Christmas bauble"@en ;
+    rdfs:label "Bóla de Nadal"@gl ;
+    vcl:elementType vcl:Bauble ;
+    dul:isMemberOf vcl:ChristmasLightingPlaces ;
+    dul:isLocationOf vcl:VigoChristmasLights ;
+    rdfs:comment "A Farola de Urzáiz, end of Rúa do Príncipe nearest Rúa de Urzáiz"@en ;
+    rdfs:seeAlso <https://www.openstreetmap.org/way/1000779169> ;
+    geo:hasGeometry vcl:Bauble_FarolaPrincipe_geom .
+
+vcl:Bauble_FarolaPrincipe_geom a sf:Point ;
+    geo:asWKT "POINT (-8.7200925 42.2357978)"^^geo:wktLiteral ;
+    wgs84:alt "44"^^xsd:decimal ;
+    dcterms:source "OpenStreetMap via Overture Maps; altitude from AWS Terrain Tiles (EU-DEM)" .
+
+vcl:Square_Vialia a vcl:LightingElement, dul:Place, geo:Feature ;
+    rdfs:label "Public square of the Vialia shopping centre"@en ;
+    rdfs:label "Praza pública do Centro Comercial Vialia"@gl ;
+    vcl:elementType vcl:PublicSquare ;
+    dul:isMemberOf vcl:ChristmasLightingPlaces ;
+    dul:isLocationOf vcl:VigoChristmasLights ;
+    rdfs:comment "Roof of the Vigo-Urzáiz station and Vialia building (OSM way 403736464)"@en ;
+    rdfs:seeAlso <https://www.openstreetmap.org/way/403736464> ;
+    geo:hasGeometry vcl:Square_Vialia_geom .
+
+vcl:Square_Vialia_geom a sf:Polygon ;
+    geo:asWKT "POLYGON ((-8.7119261 42.2353114, -8.7120065 42.2352812, -8.7122886 42.2351645, -8.7123773 42.2351226, -8.7124814 42.2350737, -8.7125285 42.2350522, -8.7125583 42.2350383, -8.7127966 42.2349348, -8.7128884 42.2348889, -8.7133005 42.2346831, -8.7138501 42.2343762, -8.7139534 42.2341945, -8.7138921 42.2341994, -8.7137919 42.2342393, -8.7138331 42.2340483, -8.7141956 42.233942, -8.7143181 42.2337467, -8.7141322 42.2336757, -8.7133416 42.2338831, -8.7122241 42.2341733, -8.7120499 42.2342185, -8.7118797 42.2342963, -8.7112904 42.2345278, -8.7110714 42.2345911, -8.7100793 42.2349809, -8.7099648 42.2350945, -8.7098727 42.2351305, -8.7097865 42.2351635, -8.7096933 42.2352857, -8.7094908 42.2353665, -8.7093094 42.235531, -8.7091762 42.2356335, -8.7091884 42.2356508, -8.7091999 42.2356675, -8.7090766 42.2357161, -8.709199 42.2358869, -8.7092284 42.2359278, -8.7092571 42.2359679, -8.7092808 42.236001, -8.7093159 42.23605, -8.7093452 42.2360908, -8.7094798 42.2362825, -8.7101924 42.2359981, -8.7109204 42.235705, -8.7118255 42.2353507, -8.7119261 42.2353114))"^^geo:wktLiteral ;
+    wgs84:alt "51"^^xsd:decimal ;
+    dcterms:source "OpenStreetMap via Overture Maps; altitude from AWS Terrain Tiles (EU-DEM)" .

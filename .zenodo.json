@@ -1,0 +1,19 @@
+{
+  "title": "vigo-christmas-lights-skyglow: Christmas lighting and night-sky brightness in Vigo (Spain), an event study with a knowledge graph",
+  "upload_type": "software",
+  "description": "Code, SPARQL queries, RDF knowledge graph (without the raw observations) and results of an event study of the nightly switch-off of the Christmas lighting of Vigo (Spain), using the Sky Quality Meter network of MeteoGalicia (winters 2023-24 to 2025-26). The raw sky-brightness and weather data are public and can be obtained from MeteoGalicia.",
+  "creators": [
+    {
+      "name": "Tilve, Víctor",
+      "orcid": "0000-0002-9904-7735",
+      "affiliation": "Calidade do Ceo Nocturno; Centro Asociado UNED-Pontevedra; REECL"
+    }
+  ],
+  "keywords": ["light pollution", "skyglow", "Christmas lighting", "Sky Quality Meter", "knowledge graph", "SPARQL", "GeoSPARQL", "event study", "Vigo"],
+  "license": "MIT",
+  "language": "eng",
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.18679318", "relation": "isDerivedFrom", "scheme": "doi"},
+    {"identifier": "https://github.com/victortilve/TFM-IA", "relation": "isDerivedFrom", "scheme": "url"}
+  ]
+}

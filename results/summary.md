@@ -1,0 +1,40 @@
+# Event-study results (auto-generated)
+
+| analysis            | schedule   | season_set   |   n_lights |   n_control |   tau_mag |   ci_lo |   ci_hi |   p_perm_one_sided |   f_lights |   z_vs_placebo |   mde_mag |
+|:--------------------|:-----------|:-------------|-----------:|------------:|----------:|--------:|--------:|-------------------:|-----------:|---------------:|----------:|
+| porto_vigo          | weekday    | exploratory  |         23 |          28 |     0.55  |   0.165 |   0.929 |              0.002 |      0.397 |          3.76  |     0.484 |
+| porto_vigo          | weekday    | confirmatory |         15 |          15 |     0.04  |  -0.365 |   0.45  |              0.428 |      0.036 |          0.087 |     0.512 |
+| porto_vigo          | weekday    | all          |         38 |          43 |     0.356 |   0.069 |   0.642 |              0.006 |      0.279 |          3.007 |     0.363 |
+| porto_vigo          | weekend    | exploratory  |         22 |          24 |    -0.061 |  -0.401 |   0.276 |              0.625 |     -0.057 |         -0.889 |     0.435 |
+| porto_vigo          | weekend    | confirmatory |         12 |          12 |     0.216 |  -0.341 |   0.774 |              0.248 |      0.18  |          0.765 |     0.711 |
+| porto_vigo          | weekend    | all          |         34 |          36 |     0.032 |  -0.263 |   0.327 |              0.415 |      0.029 |          0.501 |     0.374 |
+| porto_vigo-forcarei | weekday    | exploratory  |         22 |          27 |     0.603 |   0.208 |   1.004 |              0.002 |      0.426 |          5.685 |     0.509 |
+| porto_vigo-forcarei | weekday    | confirmatory |         15 |          15 |    -0.079 |  -0.465 |   0.359 |              0.637 |     -0.076 |         -0.347 |     0.521 |
+| porto_vigo-forcarei | weekday    | all          |         37 |          42 |     0.34  |   0.043 |   0.636 |              0.013 |      0.269 |          2.629 |     0.378 |
+| porto_vigo-forcarei | weekend    | exploratory  |         22 |          24 |    -0.09  |  -0.461 |   0.286 |              0.677 |     -0.087 |         -0.947 |     0.474 |
+| porto_vigo-forcarei | weekend    | confirmatory |         12 |          12 |     0.002 |  -0.551 |   0.552 |              0.495 |      0.002 |          0.182 |     0.696 |
+| porto_vigo-forcarei | weekend    | all          |         34 |          36 |    -0.061 |  -0.363 |   0.246 |              0.64  |     -0.058 |         -0.323 |     0.385 |
+| porto_vigo-illa_ons | weekday    | exploratory  |         23 |          28 |     0.544 |   0.119 |   0.987 |              0.004 |      0.394 |          3.65  |     0.55  |
+| porto_vigo-illa_ons | weekday    | confirmatory |         15 |          15 |    -0.198 |  -0.706 |   0.291 |              0.765 |     -0.2   |         -0.958 |     0.634 |
+| porto_vigo-illa_ons | weekday    | all          |         38 |          43 |     0.268 |  -0.065 |   0.592 |              0.053 |      0.218 |          2.792 |     0.419 |
+| porto_vigo-illa_ons | weekend    | exploratory  |         22 |          22 |     0.074 |  -0.387 |   0.559 |              0.38  |      0.066 |          2.796 |     0.601 |
+| porto_vigo-illa_ons | weekend    | confirmatory |         12 |          12 |     0.392 |  -0.182 |   1.001 |              0.116 |      0.303 |          1.192 |     0.748 |
+| porto_vigo-illa_ons | weekend    | all          |         34 |          34 |     0.187 |  -0.177 |   0.558 |              0.163 |      0.158 |          1.753 |     0.469 |
+| illas_cies          | weekday    | exploratory  |         23 |          28 |    -0.031 |  -0.243 |   0.181 |              0.67  |     -0.029 |          0.174 |     0.268 |
+| illas_cies          | weekday    | confirmatory |         15 |          15 |     0.184 |  -0.044 |   0.405 |              0.063 |      0.156 |          2.064 |     0.282 |
+| illas_cies          | weekday    | all          |         38 |          43 |     0.042 |  -0.113 |   0.195 |              0.34  |      0.038 |          1.129 |     0.197 |
+| illas_cies          | weekend    | exploratory  |         22 |          24 |     0.033 |  -0.21  |   0.286 |              0.41  |      0.03  |         -0.269 |     0.315 |
+| illas_cies          | weekend    | confirmatory |         12 |          12 |    -0.142 |  -0.404 |   0.127 |              0.838 |     -0.14  |         -1.77  |     0.334 |
+| illas_cies          | weekend    | all          |         34 |          36 |    -0.029 |  -0.212 |   0.16  |              0.598 |     -0.028 |         -1.81  |     0.238 |
+| illas_cies-forcarei | weekday    | exploratory  |         22 |          27 |     0.012 |  -0.203 |   0.227 |              0.579 |      0.011 |          0.644 |     0.272 |
+| illas_cies-forcarei | weekday    | confirmatory |         15 |          15 |     0.137 |  -0.095 |   0.368 |              0.136 |      0.119 |          2.234 |     0.293 |
+| illas_cies-forcarei | weekday    | all          |         37 |          42 |     0.054 |  -0.102 |   0.214 |              0.328 |      0.049 |          2.144 |     0.201 |
+| illas_cies-forcarei | weekend    | exploratory  |         22 |          24 |    -0.022 |  -0.244 |   0.206 |              0.571 |     -0.021 |         -1.003 |     0.287 |
+| illas_cies-forcarei | weekend    | confirmatory |         12 |          12 |    -0.276 |  -0.567 |   0.007 |              0.957 |     -0.289 |         -2.795 |     0.362 |
+| illas_cies-forcarei | weekend    | all          |         34 |          36 |    -0.111 |  -0.286 |   0.064 |              0.869 |     -0.108 |         -2.051 |     0.224 |
+| illas_cies-illa_ons | weekday    | exploratory  |         23 |          28 |     0.018 |  -0.223 |   0.214 |              0.474 |      0.017 |          0.642 |     0.283 |
+| illas_cies-illa_ons | weekday    | confirmatory |         15 |          15 |    -0.093 |  -0.423 |   0.196 |              0.702 |     -0.089 |         -0.123 |     0.394 |
+| illas_cies-illa_ons | weekday    | all          |         38 |          43 |    -0.028 |  -0.222 |   0.147 |              0.601 |     -0.026 |          0.559 |     0.234 |
+| illas_cies-illa_ons | weekend    | exploratory  |         22 |          22 |     0.134 |  -0.112 |   0.391 |              0.16  |      0.116 |          1.005 |     0.321 |
+| illas_cies-illa_ons | weekend    | confirmatory |         12 |          12 |    -0.014 |  -0.259 |   0.234 |              0.542 |     -0.013 |         -0.453 |     0.316 |
+| illas_cies-illa_ons | weekend    | all          |         34 |          34 |     0.082 |  -0.101 |   0.27  |              0.202 |      0.073 |          0.468 |     0.237 |

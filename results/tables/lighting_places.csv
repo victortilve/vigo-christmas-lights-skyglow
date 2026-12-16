@@ -1,0 +1,8 @@
+element,geometry,lon,lat,altitude_m
+Christmas tree,Point,-8.725263,42.237918,31
+Gift box,Point,-8.716464,42.234445,64
+Decorative elements along Rúa Policarpo Sanz,LineString,-8.7225,42.237617,32
+Ferris wheel,Point,-8.720589,42.239263,18
+Christmas bauble,Point,-8.720092,42.235798,44
+Public square of the Vialia shopping centre,Polygon,-8.711532,42.234956,51
+SQM Porto de Vigo,Point,-8.727587,42.24167,7

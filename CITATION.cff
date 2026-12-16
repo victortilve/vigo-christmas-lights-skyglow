@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or the knowledge graph, please cite it as below."
+title: "vigo-christmas-lights-skyglow: Christmas lighting and night-sky brightness in Vigo (Spain), an event study with a knowledge graph"
+type: software
+authors:
+  - family-names: Tilve
+    given-names: Víctor
+    orcid: "https://orcid.org/0000-0002-9904-7735"
+    affiliation: "Calidade do Ceo Nocturno; Centro Asociado UNED-Pontevedra; Red Española de Estudios sobre la Contaminación Lumínica (REECL)"
+repository-code: "https://github.com/victortilve/vigo-christmas-lights-skyglow"
+license: MIT
+keywords:
+  - light pollution
+  - skyglow
+  - Christmas lighting
+  - Sky Quality Meter
+  - knowledge graph
+  - SPARQL
+  - GeoSPARQL
+  - event study
+references:
+  - type: thesis
+    authors:
+      - family-names: Tilve
+        given-names: Víctor
+    title: "Trabajo Fin de Máster (TFM-IA): representación del conocimiento en contaminación lumínica"
+    doi: "10.5281/zenodo.18679318"

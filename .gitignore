@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+data/graph/
+data/tables/
+.ipynb_checkpoints/
+data/raw/meteogalicia/*.csv*
+.venv/
+scratch_claude/
+# third-party photographs (Ricardo Lago) and the Word build that embeds them: not in git until permission is confirmed
+paper/lrt/figures/fig1_lago_*.jpg
+paper/lrt/*.docx
+!paper/lrt/reference_lrt.docx
+paper/lrt/*.pdf

@@ -1,0 +1,103 @@
+@prefix vcl:     <http://example.org/vcl#> .
+@prefix sosa:    <http://www.w3.org/ns/sosa/> .
+@prefix ssn:     <http://www.w3.org/ns/ssn/> .
+@prefix time:    <http://www.w3.org/2006/time#> .
+@prefix event:   <http://purl.org/NET/c4dm/event.owl#> .
+@prefix owl:     <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs:    <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:     <http://www.w3.org/2001/XMLSchema#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix qudt:    <http://qudt.org/schema/qudt/> .
+
+# ---------------------------------------------------------------------------
+# Vocabulary for the Vigo Christmas Lights (VCL) sky-brightness study.
+# Reuses SOSA/SSN (observations), OWL-Time (instants/intervals), the Event
+# ontology and DUL (campaign -> nights). Only study-specific terms live here.
+# NOTE: the namespace is a placeholder; register a persistent IRI (e.g. w3id.org)
+# before publication and replace it repository-wide.
+# ---------------------------------------------------------------------------
+
+<http://example.org/vcl> a owl:Ontology ;
+    dcterms:title "Vocabulary for the Vigo Christmas-lights night-sky-brightness study"@en ;
+    dcterms:creator "Víctor Tilve" ;
+    rdfs:comment "Derived from the knowledge-representation work of the TFM-IA repository (https://github.com/victortilve/TFM-IA)."@en .
+
+# --- Observable properties --------------------------------------------------
+vcl:NightSkyBrightness a sosa:ObservableProperty ;
+    rdfs:label "Zenithal night sky brightness"@en ;
+    rdfs:comment "Zenithal sky radiance in the SQM band, expressed in mag/arcsec^2 (larger = darker)."@en ;
+    qudt:unit "mag/arcsec2" .
+
+vcl:AirTemperature      a sosa:ObservableProperty ; rdfs:label "Air temperature"@en .
+vcl:RelativeHumidity    a sosa:ObservableProperty ; rdfs:label "Relative humidity"@en .
+vcl:DewPoint            a sosa:ObservableProperty ; rdfs:label "Dew point"@en .
+vcl:Precipitation       a sosa:ObservableProperty ; rdfs:label "Precipitation (10-min accumulation)"@en .
+vcl:AtmosphericPressure a sosa:ObservableProperty ; rdfs:label "Atmospheric pressure"@en .
+vcl:WindSpeed           a sosa:ObservableProperty ; rdfs:label "Wind speed"@en .
+vcl:SolarIrradiance     a sosa:ObservableProperty ; rdfs:label "Global solar irradiance"@en .
+
+# --- Astronomical context attached to each observation ----------------------
+vcl:sunAltitude a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ; rdfs:range xsd:decimal ;
+    rdfs:label "Sun altitude (degrees)"@en ;
+    rdfs:comment "Topocentric apparent altitude of the Sun at sosa:resultTime, computed with PyEphem for the sensor location."@en .
+
+vcl:moonAltitude a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ; rdfs:range xsd:decimal ;
+    rdfs:label "Moon altitude (degrees)"@en .
+
+vcl:moonIllumination a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ; rdfs:range xsd:decimal ;
+    rdfs:label "Illuminated fraction of the lunar disc (0-1)"@en .
+
+vcl:isAstronomicalNight a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ; rdfs:range xsd:boolean ;
+    rdfs:comment "True when the Sun is at or below -18 degrees. Replaces the TFM-IA flag esNocheAstronomica, which actually used civil twilight (-6 degrees)."@en .
+
+vcl:isMoonAboveHorizon a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ; rdfs:range xsd:boolean ;
+    rdfs:comment "True when the Moon's apparent altitude is above 0 degrees. Such observations are excluded from the analysis: moonlight is not modelled."@en .
+
+vcl:qualityCode a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ;
+    rdfs:comment "Validation code delivered by MeteoGalicia ('Código validación')."@en .
+
+vcl:christmasLightsOn a owl:DatatypeProperty ;
+    rdfs:domain sosa:Observation ; rdfs:range xsd:boolean ;
+    rdfs:comment "Materialised by kg/queries/10_tag_lights_on.ru: true when resultTime falls inside a scheduled lighting interval."@en .
+
+# --- Lighting events ---------------------------------------------------------
+vcl:ChristmasLightingCampaign a owl:Class ;
+    rdfs:subClassOf event:Event ;
+    rdfs:label "Christmas lighting campaign"@en .
+
+vcl:LightingNight a owl:Class ;
+    rdfs:subClassOf event:Event ;
+    rdfs:label "Lighting night"@en ;
+    rdfs:comment "One evening of a campaign; dcterms:date is the evening (local) date; time:hasTime gives switch-on and switch-off instants in UTC."@en .
+
+vcl:ScheduleType a owl:Class ; rdfs:label "Lighting schedule type"@en .
+vcl:WeekdaySchedule a vcl:ScheduleType ;
+    rdfs:label "Weekday schedule (Sun-Wed evenings, switch-off around midnight local time)"@en .
+vcl:WeekendSchedule a vcl:ScheduleType ;
+    rdfs:label "Weekend schedule (Thu-Sat evenings, switch-off around 02:00 local time)"@en .
+vcl:AllNightSchedule a vcl:ScheduleType ;
+    rdfs:label "All-night schedule (holidays and their eves)"@en .
+vcl:InaugurationSchedule a vcl:ScheduleType ;
+    rdfs:label "Inauguration night"@en .
+
+vcl:scheduleType a owl:ObjectProperty ; rdfs:domain vcl:LightingNight ; rdfs:range vcl:ScheduleType .
+vcl:scheduleSource a owl:ObjectProperty ; rdfs:comment "Provenance of the schedule (press release, municipal telemetry...)."@en .
+vcl:ScheduleSource a owl:Class .
+vcl:verified a owl:DatatypeProperty ; rdfs:range xsd:boolean .
+vcl:campaignStart a owl:DatatypeProperty ; rdfs:range xsd:date .
+vcl:campaignEnd a owl:DatatypeProperty ; rdfs:range xsd:date .
+vcl:isPartOf a owl:ObjectProperty .
+
+# --- Study design roles of the sensors ---------------------------------------
+vcl:StudyRole a owl:Class .
+vcl:TargetSite    a vcl:StudyRole ; rdfs:label "Target site (expected direct effect)"@en .
+vcl:SecondarySite a vcl:StudyRole ; rdfs:label "Secondary site (possible residual effect)"@en .
+vcl:ControlSite   a vcl:StudyRole ; rdfs:label "Control site (no exposure to Vigo lights)"@en .
+vcl:studyRole a owl:ObjectProperty ; rdfs:domain sosa:Sensor ; rdfs:range vcl:StudyRole .
+vcl:distanceToLightsKm a owl:DatatypeProperty ; rdfs:domain sosa:Sensor ; rdfs:range xsd:decimal .

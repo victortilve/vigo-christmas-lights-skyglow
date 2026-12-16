@@ -1,0 +1,20 @@
+# Switch-on / switch-off instants of every lighting night, per campaign.
+# Source of truth for the event study: the analysis code never hard-codes a schedule.
+PREFIX vcl:     <http://example.org/vcl#>
+PREFIX dul:     <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#>
+PREFIX time:    <http://www.w3.org/2006/time#>
+PREFIX dcterms: <http://purl.org/dc/terms/>
+
+SELECT ?campaign ?night ?date ?scheduleType ?switchOn ?switchOff ?verified
+WHERE {
+  ?campaign a vcl:ChristmasLightingCampaign ;
+            dul:hasPart ?night ;
+            vcl:scheduleSource ?source .
+  OPTIONAL { ?source vcl:verified ?verified }
+  ?night dcterms:date ?date ;
+         vcl:scheduleType ?scheduleType ;
+         time:hasTime ?interval .
+  ?interval time:hasBeginning/time:inXSDDateTimeStamp ?switchOn ;
+            time:hasEnd/time:inXSDDateTimeStamp       ?switchOff .
+}
+ORDER BY ?date

@@ -1,0 +1,30 @@
+@prefix vcl:  <http://example.org/vcl#> .
+@prefix geo:  <http://www.opengis.net/ont/geosparql#> .
+@prefix sf:   <http://www.opengis.net/ont/sf#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix wd:   <http://www.wikidata.org/entity/> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix dul:  <http://www.ontologydesignpatterns.org/ont/dul/DUL.owl#> .
+
+# Reference places of the study.
+# Porta do Sol: area centroid of OpenStreetMap relation 20016804 (place=square),
+# retrieved 2026-12-15 via Nominatim (polygon_geojson). Cross-checked with Wikidata
+# Q126946339 P625 (42.237924825651625, -8.725307200702348): 3.7 m apart.
+# The TFM-IA event graphs used POINT(-8.727501 42.240278), ~330 m NW of the square.
+
+vcl:PortaDoSol a dul:Place, geo:Feature ;
+    rdfs:label "Porta do Sol (Vigo) - centre of the Christmas lighting, main tree"@en ;
+    rdfs:label "Porta do Sol (Vigo)"@gl ;
+    dul:isLocationOf vcl:VigoChristmasLights ;
+    vcl:isReferenceCentre true ;
+    vcl:coordinatesVerified true ;
+    owl:sameAs wd:Q126946339 ;
+    rdfs:seeAlso <https://www.openstreetmap.org/relation/20016804> ;
+    geo:hasGeometry vcl:PortaDoSol_geom .
+
+vcl:PortaDoSol_geom a sf:Point ;
+    geo:asWKT "POINT(-8.7252633 42.2379176)"^^geo:wktLiteral .
+
+vcl:Vigo a dul:Place ;
+    rdfs:label "Vigo"@en ;
+    rdfs:seeAlso wd:Q8745 .
